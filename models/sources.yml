@@ -1,0 +1,13 @@
+sources:
+  - name: airbnb
+    schema: raw
+    tables:
+      - name: listings
+        identifier: listings
+
+      - name: hosts
+        identifier: hosts
+
+      - name: reviews
+        identifier: reviews
+        loaded_at_field: date
